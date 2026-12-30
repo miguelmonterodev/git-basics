@@ -1,4 +1,18 @@
 # Git Basics
+[Setting up Git in Linux](https://github.com/TheOdinProject/curriculum/blob/main/foundations/installations/installation_guides/git/linux.md)
+Update the system:
+```Bash
+sudo apt update
+sudo apt upgrade
+```
+Install Git:
+```Bash
+sudo apt install git
+```
+Verify Git version:
+```Bash
+git --version
+```
 ## Setting up Git
 ```Bash
 git config --global "Your Name"
